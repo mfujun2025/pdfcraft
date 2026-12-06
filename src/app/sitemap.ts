@@ -57,6 +57,15 @@ const STATIC_PAGES = [
 ];
 
 /**
+ * 统一补尾斜杠：与 next.config.js 的 trailingSlash: true 及页面 canonical 保持一致，
+ * 避免 sitemap 中每条 URL 都触发一次 308 跳转，浪费抓取预算。
+ */
+function withSlash(path: string): string {
+  if (path === '/' || path.endsWith('/')) return path;
+  return `${path}/`;
+}
+
+/**
  * Generate the complete sitemap
  */
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -66,7 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Static pages
   for (const page of STATIC_PAGES) {
     entries.push({
-      url: `${siteConfig.url}${page.path}`,
+      url: `${siteConfig.url}${withSlash(page.path)}`,
       lastModified,
       changeFrequency: page.changeFrequency as 'daily' | 'weekly' | 'monthly',
       priority: page.priority,
@@ -76,7 +85,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Tool pages
   for (const tool of getAllTools()) {
     entries.push({
-      url: `${siteConfig.url}/tools/${tool.slug}`,
+      url: `${siteConfig.url}${withSlash(`/tools/${tool.slug}`)}`,
       lastModified,
       changeFrequency: CHANGE_FREQUENCY.toolPage,
       priority: PRIORITY.toolPage,
@@ -86,7 +95,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Tool category pages
   for (const category of TOOL_CATEGORIES) {
     entries.push({
-      url: `${siteConfig.url}/tools/category/${category}`,
+      url: `${siteConfig.url}${withSlash(`/tools/category/${category}`)}`,
       lastModified,
       changeFrequency: CHANGE_FREQUENCY.toolPage,
       priority: PRIORITY.categoryPage,
@@ -96,7 +105,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Article pages
   for (const article of getAllArticles()) {
     entries.push({
-      url: `${siteConfig.url}/articles/${article.slug}`,
+      url: `${siteConfig.url}${withSlash(`/articles/${article.slug}`)}`,
       lastModified: new Date(article.updatedAt),
       changeFrequency: CHANGE_FREQUENCY.articlePage,
       priority: PRIORITY.articlePage,
