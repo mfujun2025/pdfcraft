@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { Shield, Lock, FileCheck, Github, Mail } from 'lucide-react';
 import { type Locale } from '@/lib/i18n/config';
+import { PromoBanner } from '@/components/common/PromoBanner';
 
 export const SITE_EMAIL = 'mfujun@agent.qq.com';
 
@@ -155,6 +156,9 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
             </div>
           </div>
         </div>
+
+        {/* 页脚推广位（无 H2、nofollow，见 src/config/promo.ts） */}
+        <PromoBanner />
 
         {/* Copyright */}
         <div className="pt-8 border-t border-[hsl(var(--color-border))] flex flex-col md:flex-row items-center justify-between gap-4">
