@@ -15,6 +15,11 @@ export const siteConfig = {
     email: 'mfujun@agent.qq.com',
   },
   creator: 'pdf.中国',
+  // 品牌实体关联：新旧域名 + GitHub 属于同一项目，帮助搜索引擎把旧域权重关联到新域
+  sameAs: [
+    'https://github.com/mfujun2025/pdfcraft',
+    'https://pdfcraft.devtoolcafe.com/en/',
+  ],
   keywords: [
     'PDF工具',
     '在线PDF工具',

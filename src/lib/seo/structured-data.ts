@@ -306,7 +306,8 @@ export function generateOrganizationSchema(): OrganizationSchema {
     name: siteConfig.name,
     url: siteConfig.url,
     logo: `${siteConfig.url}/images/logo.png`,
-    sameAs: siteConfig.links.github ? [siteConfig.links.github] : [],
+    // sameAs 声明新旧域名与 GitHub 为同一实体，便于搜索引擎传递品牌权重
+    sameAs: siteConfig.sameAs,
   };
 }
 

@@ -3,7 +3,8 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations } from 'next-intl/server';
 import { fontVariables } from '@/lib/fonts';
 import { SkipLink } from '@/components/common/SkipLink';
-import { generateHomeMetadata } from '@/lib/seo';
+import { JsonLd } from '@/components/seo/JsonLd';
+import { generateHomeMetadata, generateOrganizationSchema, generateWebSiteSchema } from '@/lib/seo';
 import '@/app/globals.css';
 
 /**
@@ -39,6 +40,7 @@ export default async function RootLayout({
   return (
     <html lang="zh-CN" dir="ltr" suppressHydrationWarning>
       <head>
+        <JsonLd data={[generateOrganizationSchema(), generateWebSiteSchema('zh')]} />
         <meta name="color-scheme" content="light dark" />
         <style dangerouslySetInnerHTML={{ __html: 'html{scrollbar-gutter:stable}' }} />
         <script
