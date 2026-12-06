@@ -23,7 +23,7 @@
 
 ## 📖 About
 
-**Official website:** [pdf.中国](https://pdf.xn--fiqs8s/) (中文版) · [English version](https://pdfcraft.devtoolcafe.com/en/)
+**Official website:** [pdf.中国](https://pdf.xn--fiqs8s/)
 
 **PDFCraft** is a comprehensive suite of PDF tools designed for privacy and performance. Unlike many online converters, PDFCraft processes your files entirely within your browser using WebAssembly technology. Your documents **never** leave your device, ensuring maximum security for your sensitive data.
 
