@@ -13,7 +13,7 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fpdfcraft.devtoolcafe.com%2Fen%2F)](https://pdfcraft.devtoolcafe.com/en/)
+[![Official Site](https://img.shields.io/badge/Official-Site-blue)](https://pdf.xn--fiqs8s/)
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)
 ![React](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)
@@ -22,6 +22,8 @@
 </div>
 
 ## 📖 About
+
+**Official website:** [pdf.中国](https://pdf.xn--fiqs8s/) (中文版) · [English version](https://pdfcraft.devtoolcafe.com/en/)
 
 **PDFCraft** is a comprehensive suite of PDF tools designed for privacy and performance. Unlike many online converters, PDFCraft processes your files entirely within your browser using WebAssembly technology. Your documents **never** leave your device, ensuring maximum security for your sensitive data.
 
