@@ -81,6 +81,7 @@ import { articlesBatch75 } from './content/batch-75';
 import { articlesBatch76 } from './content/batch-76';
 import { articlesBatch77 } from './content/batch-77';
 import { articlesBatch78 } from './content/batch-78';
+import { articlesBatch79 } from './content/batch-79';
 
 export const articles: Article[] = [
   ...articlesBatch1,
@@ -161,6 +162,7 @@ export const articles: Article[] = [
   ...articlesBatch76,
   ...articlesBatch77,
   ...articlesBatch78,
+  ...articlesBatch79,
 ].sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1));
 
 export function getAllArticles(): Article[] {
